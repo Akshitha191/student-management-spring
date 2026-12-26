@@ -36,7 +36,7 @@ Run Main.java as a Java Application in Eclipse and use the console menu to perfo
 
 ## Screenshots
 ### Add Operations
-![Add Operations](screenshots/add-operations.png)
+![Add Operations](screenshots/Screenshot%202026-12-26%20124200.png)
 
 ## Conclusion
 Successfully implemented and tested a console-based Student Management System using Spring Framework.
