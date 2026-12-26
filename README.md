@@ -36,3 +36,6 @@ Run Main.java as a Java Application in Eclipse and use the console menu to perfo
 
 ## Conclusion
 Successfully implemented and tested a console-based Student Management System using Spring Framework.
+
+## Contributors
+- [K. Akshitha](https://github.com/Akshitha191)
