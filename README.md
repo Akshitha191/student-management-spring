@@ -34,10 +34,6 @@ A Java-based Student Management System developed using Spring Framework without 
 ## Execution
 Run Main.java as a Java Application in Eclipse and use the console menu to perform CRUD operations.
 
-## Screenshots
-### Add Operations
-![Add Operations](screenshots/Screenshot%202026-12-26%20124200.png)
-
 ## Conclusion
 Successfully implemented and tested a console-based Student Management System using Spring Framework.
 
